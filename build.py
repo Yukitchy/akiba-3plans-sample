@@ -54,7 +54,7 @@ def detail(c):
 <h3>Where we eat</h3><div class="eats">{fd}</div>
 <div class="notes"><p><b>Good for</b> {html.escape(c['good'])}</p><p><b>Keep in mind</b> {html.escape(c['mind'])}</p></div>
 <p class="links">{ln}</p>
-<a class="choose" href="mailto:icchan417@gmail.com?subject={html.escape(sub)}">Choose course {c['id']}</a>
+<a class="choose" href="mailto:japantour@muse.ai?subject={html.escape(sub)}">Choose course {c['id']}</a>
 </div></section>'''
 
 HERO_CSS = """
